@@ -1,0 +1,35 @@
+name: stepsync
+description: StepSync - walking tracker app for Android.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  geolocator: ^11.0.0
+  pedometer: ^4.0.2
+  provider: ^6.1.1
+  shared_preferences: ^2.2.2
+  sqflite: ^2.3.0
+  path: ^1.8.3
+  cupertino_icons: ^1.0.6
+  fl_chart: ^0.66.2
+  mapbox_maps_flutter: ^2.1.0
+  intl: ^0.19.0
+  permission_handler: ^11.3.0
+  uuid: ^4.3.3
+  image_picker: ^1.2.0
+  flutter_local_notifications: ^17.2.2
+  share_plus: ^12.0.1
+  path_provider: ^2.1.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
